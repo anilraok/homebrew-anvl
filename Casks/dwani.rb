@@ -1,6 +1,6 @@
 cask "dwani" do
-  version "0.1.10"
-  sha256 "1ca8899d530d3d0bd0fb19b7ddf0e8d06cf88110a13367366efd5ca430a272e2"
+  version "0.1.11"
+  sha256 "3a25a29776c2fe93d00604727b79e06ef1f7fad1768a5d443ba720d021820576"
 
   url "https://dl.dwani.app/Dwani-#{version}.dmg"
   name "Dwani"
